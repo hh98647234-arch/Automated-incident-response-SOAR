@@ -1,0 +1,18 @@
+Time: 2026-12-16 21:19:09.724940
+Incident: Brute Force
+source IP: 192.168.1.10
+Failed Attempts: 5
+Severity: HIGH
+Action: Simulated IP Blocking
+Status: Simulated Containment
+---------------------
+Time: 2026-12-16 22:40:21.698329
+Event Time: 2026-11-16T10:00:00.000+0500
+Incident: Potential Brute Force
+Source IP: 192.168.1.10
+Username: admin
+Failed Attempts: 5
+Severity: HIGH
+Action: simulated IP Blocking
+Status: simulated containment
+------------------------
